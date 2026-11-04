@@ -32,34 +32,22 @@ void app_process(app_t *app) {
 	if (tick - app->last_tick >=200) {
 		app->last_tick = tick;
 
-		switch (app->ADPS_detectedColor) {
-		case 1:
-			app->SERVO_angle = 45;
-			r = 70;
-			g = 0;
-			b = 0;
 
-			break;
-		case 2:
-			app->SERVO_angle = 90;
-			r = 0;
-			g = 70;
-			b = 0;
+	    // 1. Proximity -> Servo mapping (0..255 -> 0..180 deg)
+	    uint16_t prox = bsp_APDS9960_getProximity();
 
-			break;
-		case 3:
-			app->SERVO_angle = 180;
-			r = 0;
-			g = 0;
-			b = 70;
+	    // Scale 0..255 to 0..180
+	    app->SERVO_angle = (prox * 180) / 255;
+	    bsp_SERVO_SetAngle((uint8_t)app->SERVO_angle);
 
-			break;
-		default:
-			app->SERVO_angle = 0;
-			r = 70;
-			g = 70;
-			b = 70;
-		}
+	    // 2. Color
+
+	    switch (app->ADPS_detectedColor) {
+	        case 1: r = 70; g = 0;  b = 0;  break; // Red
+	        case 2: r = 0;  g = 70; b = 0;  break; // Green
+	        case 3: r = 0;  g = 0;  b = 70; break; // Blue
+	        default: r = 30; g = 30; b = 30; break;
+	    }
 		// Command hardware directly
 		bsp_SERVO_SetAngle(app->SERVO_angle);
 

@@ -27,6 +27,7 @@ void bsp_SERVO_SetAngle(uint8_t bsp_Servo_angle);
 
 void bsp_APDS9960_DetectColor(color_t myColor);
 uint8_t bsp_APDS9960_getDetectColor(void);
+uint16_t bsp_APDS9960_getProximity(void);
 
 // void bsp_APDS9960_DetectProximity(color_t myColor);
 

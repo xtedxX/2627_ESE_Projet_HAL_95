@@ -63,7 +63,7 @@ void bsp_APDS9960_DetectColor(color_t myColor){
         APDS9960_DetectColor(bsp_ctx.myColor.red_val, bsp_ctx.myColor.green_val, bsp_ctx.myColor.blue_val, &bsp_ctx.bsp_ADPS_detectedColor);
 
         /* 3. Read Proximity opportunistically */
-//        APDS9960_ReadProximity(&bsp_ctx.myColor.proximity_val);
+        APDS9960_ReadProximity(&bsp_ctx.myColor.proximity_val);
 
         /* 4. Execute Hardware Interrupt Clear (Sends STOP condition) */
         APDS9960_AIClearInterrupt();
@@ -74,6 +74,9 @@ uint8_t bsp_APDS9960_getDetectColor(void){
 	return bsp_ctx.bsp_ADPS_detectedColor;
 }
 
+uint16_t bsp_APDS9960_getProximity(void){
+	return bsp_ctx.myColor.proximity_val;
+}
 
 // Callbacks
 void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin) {
