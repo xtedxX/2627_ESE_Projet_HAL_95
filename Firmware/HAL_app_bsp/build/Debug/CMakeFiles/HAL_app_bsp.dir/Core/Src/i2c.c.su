@@ -1,0 +1,3 @@
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/Core/Src/i2c.c:30:6:MX_I2C1_Init	8	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/Core/Src/i2c.c:73:6:HAL_I2C_MspInit	112	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/Core/Src/i2c.c:119:6:HAL_I2C_MspDeInit	16	static

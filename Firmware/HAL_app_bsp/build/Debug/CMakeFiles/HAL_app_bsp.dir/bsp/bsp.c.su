@@ -1,0 +1,7 @@
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:15:6:bsp_init	8	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:37:6:bsp_process	8	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:44:10:bsp_get_tick_ms	8	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:48:6:bsp_SERVO_SetAngle	16	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:54:6:bsp_APDS9960_DetectColor	24	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:73:9:bsp_APDS9960_getDetectColor	4	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp.c:79:6:HAL_GPIO_EXTI_Callback	16	static
