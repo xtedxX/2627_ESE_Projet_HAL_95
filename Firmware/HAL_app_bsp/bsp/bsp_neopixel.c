@@ -110,7 +110,14 @@ void bsp_neopixel_Send(void)
 	s_is_busy = true;
 	HAL_TIM_PWM_Start_DMA(neopixel_htim, neopixel_channel, (uint32_t *)pwmData, indx);
 
-	while (s_is_busy) {};
+	uint32_t wait_start = HAL_GetTick();
+	while (s_is_busy) {
+		if ((HAL_GetTick() - wait_start) > 5) {
+			HAL_TIM_PWM_Stop_DMA(neopixel_htim, neopixel_channel);
+			s_is_busy = false;
+			break;
+		}
+	}
 }
 
 
@@ -119,7 +126,7 @@ void NeoPixel_DMA_Callback(TIM_HandleTypeDef *htim)
 	if (neopixel_htim != NULL && htim->Instance == neopixel_htim->Instance)
 	{
 		HAL_TIM_PWM_Stop_DMA(neopixel_htim, neopixel_channel);
-		s_is_busy = true;
+		s_is_busy = false;
 	}
 }
 

@@ -50,7 +50,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
 	bsp/bsp_servo.c
 	bsp/bsp_apds9960_color.c	
 	bsp/bsp_neopixel.c	
-	
+	bsp/bsp_tof.c
+	bsp/VL53L0X.c
 )
 
 # Add include paths

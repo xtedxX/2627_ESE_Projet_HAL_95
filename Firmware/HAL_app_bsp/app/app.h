@@ -26,6 +26,9 @@ typedef struct {
 	uint8_t ADPS_detectedColor;
 	color_t myColor;
 
+	// ToF distance
+	uint16_t tof_distance_mm;
+
 } app_t;
 
 void app_init(app_t *app);

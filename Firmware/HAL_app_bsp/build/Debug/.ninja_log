@@ -5,9 +5,9 @@
 211	1938	8135151423481783	CMakeFiles/HAL_app_bsp.dir/Core/Src/stm32g4xx_it.c.obj	f624a0f05195644e
 114	825	8130616583611220	CMakeFiles/HAL_app_bsp.dir/Core/Src/syscalls.c.obj	eaba7267ee90dea9
 178	1692	8134910195807558	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj	ef53e2d13fffea1
-7	604	8141257655618887	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
+39	635	8155038622473107	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
 31	1255	8135220785512508	CMakeFiles/HAL_app_bsp.dir/Core/Src/dma.c.obj	ab7474b5feef6273
-36	798	8155007896714343	CMakeFiles/HAL_app_bsp.dir/Core/Src/tim.c.obj	99bbff8bac548974
+27	764	8155009096523593	CMakeFiles/HAL_app_bsp.dir/Core/Src/tim.c.obj	99bbff8bac548974
 1593	2980	8134910209966434	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj	225ff9161a498e18
 26	761	8141268093681428	CMakeFiles/HAL_app_bsp.dir/Core/Src/gpio.c.obj	2962db0ae16c3d73
 1794	3001	8134910211972885	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj	49c0662b97b73ce4
@@ -24,36 +24,55 @@
 1812	3114	8134910212143020	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj	e597696ccd0c7b4a
 1744	2728	8134910211464463	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj	b56944567e6e6c35
 1777	2920	8134910211799854	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj	69a7014423d6bebd
-6	308	8155009095764984	build.ninja	ab7e6ea84e2f48bf
-6	308	8155009095536589	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake_install.cmake	ab7e6ea84e2f48bf
-6	308	8155009095629413	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake/stm32cubemx/cmake_install.cmake	ab7e6ea84e2f48bf
-22	594	8141257655755599	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
+27	278	8155083366956784	build.ninja	ab7e6ea84e2f48bf
+27	278	8155083366687908	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake_install.cmake	ab7e6ea84e2f48bf
+27	278	8155083366794104	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake/stm32cubemx/cmake_install.cmake	ab7e6ea84e2f48bf
+11	863	8155049148134925	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
 131	992	8130610661339548	CMakeFiles/HAL_app_bsp.dir/Core/src/servo.c.obj	35ab9c37a7802d47
-800	1429	8155007904345831	HAL_app_bsp.elf	3fd7395851f2215b
-7	439	8141258633052425	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+865	1533	8155049156672915	HAL_app_bsp.elf	3fd7395851f2215b
+24	475	8155039270581968	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
 252	1868	8135151423892761	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_servo.c.obj	da4dc8a422cdf559
 1566	2827	8134910209692675	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_i2c_ex.c.obj	97d9da9ef655e6e9
 168	2000	8135151423047325	CMakeFiles/HAL_app_bsp.dir/Core/Src/i2c.c.obj	648dd90386eb8e81
 193	1811	8134910195957568	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_i2c.c.obj	c2692475312ebe70
-10	590	8141266529040037	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_apds9960_color.c.obj	118741043530c100
+29	877	8155017498448088	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_apds9960_color.c.obj	118741043530c100
 178	1986	8135151423149781	CMakeFiles/HAL_app_bsp.dir/Core/Src/usart.c.obj	5e6e68a9ce2686a0
 2728	3393	8134910221308621	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj	700c74b2edf2d500
 2708	3556	8134910221113298	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj	14f2d6b8484ccc6b
 273	1950	8135151424098675	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_neopixel.c.obj	11af4c0612a86db1
-27	278	8155009095764984	build.ninja	ab7e6ea84e2f48bf
-27	278	8155009095764984	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake_install.cmake	ab7e6ea84e2f48bf
-27	278	8155009095764984	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake/stm32cubemx/cmake_install.cmake	ab7e6ea84e2f48bf
-27	764	8155009096523593	CMakeFiles/HAL_app_bsp.dir/Core/Src/tim.c.obj	99bbff8bac548974
-767	1277	8155009103936681	HAL_app_bsp.elf	3fd7395851f2215b
-29	877	8155017498448088	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_apds9960_color.c.obj	118741043530c100
-879	1376	8155017506946745	HAL_app_bsp.elf	3fd7395851f2215b
-47	737	8155037784972001	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
-33	750	8155037784832060	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
-17	755	8155037784666587	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
-756	1471	8155037792061987	HAL_app_bsp.elf	3fd7395851f2215b
-50	630	8155038622590748	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
-39	635	8155038622473107	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
-24	475	8155039270581968	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
-476	940	8155039275101649	HAL_app_bsp.elf	3fd7395851f2215b
-25	509	8155040060146815	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
-512	971	8155040065016166	HAL_app_bsp.elf	3fd7395851f2215b
+88	963	8155083366956784	build.ninja	ab7e6ea84e2f48bf
+88	963	8155083366956784	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake_install.cmake	ab7e6ea84e2f48bf
+88	963	8155083366956784	C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/build/Debug/cmake/stm32cubemx/cmake_install.cmake	ab7e6ea84e2f48bf
+2331	4209	8155083391051367	CMakeFiles/HAL_app_bsp.dir/bsp/VL53L0X.c.obj	6877c20453df3c66
+33	4216	8155083368074002	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
+2292	4218	8155083390655361	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_tof.c.obj	442b5182dd6f6b1
+2268	4228	8155083390420182	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+32	568	8155083501851658	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
+570	2541	8155083507231877	HAL_app_bsp.elf	6cb06c58101859ee
+47	987	8155084654066289	CMakeFiles/HAL_app_bsp.dir/bsp/VL53L0X.c.obj	6877c20453df3c66
+42	621	8155085442515137	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
+54	640	8155085442642354	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+28	644	8155085442386877	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
+644	1401	8155085448540838	HAL_app_bsp.elf	6cb06c58101859ee
+7	493	8155086968635634	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
+495	1027	8155086973518153	HAL_app_bsp.elf	6cb06c58101859ee
+44	991	8155096621509923	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_tof.c.obj	442b5182dd6f6b1
+29	1005	8155096621353179	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_neopixel.c.obj	11af4c0612a86db1
+8	1017	8155096621147622	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+1017	1772	8155096631237681	HAL_app_bsp.elf	6cb06c58101859ee
+127	2095	8167105522214157	CMakeFiles/HAL_app_bsp.dir/Core/Src/main.c.obj	f57a895f4cf89ece
+364	2100	8167105524578863	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
+376	2103	8167105524694469	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+34	504	8167107229096626	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+30	450	8167107424240063	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_tof.c.obj	442b5182dd6f6b1
+57	490	8167108071171410	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_tof.c.obj	442b5182dd6f6b1
+36	616	8167108070954992	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+616	1293	8167108076765250	HAL_app_bsp.elf	6cb06c58101859ee
+27	535	8167108510033174	CMakeFiles/HAL_app_bsp.dir/bsp/bsp.c.obj	7280312925326f47
+536	997	8167108515118020	HAL_app_bsp.elf	6cb06c58101859ee
+12	571	8167109474611117	CMakeFiles/HAL_app_bsp.dir/app/app.c.obj	b674e2f4b5ea47d1
+574	1043	8167109480237771	HAL_app_bsp.elf	6cb06c58101859ee
+12	644	8167119875621978	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_tof.c.obj	442b5182dd6f6b1
+645	1165	8167119881943246	HAL_app_bsp.elf	6cb06c58101859ee
+27	422	8167120473810699	CMakeFiles/HAL_app_bsp.dir/bsp/bsp_tof.c.obj	442b5182dd6f6b1
+425	926	8167120477782076	HAL_app_bsp.elf	6cb06c58101859ee

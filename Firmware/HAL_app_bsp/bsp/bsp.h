@@ -4,6 +4,7 @@
 #include "bsp_servo.h"
 #include "bsp_neopixel.h"
 #include "bsp_apds9960_color.h"
+#include "bsp_tof.h"
 #include <stdint.h>
 
 typedef struct bsp_ctx_struct {
@@ -15,6 +16,9 @@ typedef struct bsp_ctx_struct {
 	volatile uint8_t bsp_ADPS_detectedColor;
 	apds9960AGain_t bsp_APDS_adcGain;
 	color_t myColor;
+
+	// ToF sensor
+	uint16_t bsp_tof_distance_mm;
 
 } bsp_ctx_t;
 
@@ -28,6 +32,7 @@ void bsp_SERVO_SetAngle(uint8_t bsp_Servo_angle);
 void bsp_APDS9960_DetectColor(color_t myColor);
 uint8_t bsp_APDS9960_getDetectColor(void);
 uint16_t bsp_APDS9960_getProximity(void);
+uint16_t bsp_TOF_getDistance(void);
 
 // void bsp_APDS9960_DetectProximity(color_t myColor);
 

@@ -3,6 +3,6 @@ C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:44:6:b
 C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:58:6:bsp_neopixel_Fill	24	static
 C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:69:6:bsp_neopixel_Clear	8	static
 C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:77:6:bsp_neopixel_Send	32	static
-C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:117:6:NeoPixel_DMA_Callback	16	static
-C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:129:6:HAL_TIM_PWM_PulseFinishedCallback	16	static
-C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:139:6:bsp_neopixel_IsReady	4	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:124:6:NeoPixel_DMA_Callback	16	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:136:6:HAL_TIM_PWM_PulseFinishedCallback	16	static
+C:/Juan Pablo/ENSEA/3me Anee/Projet_HALL95/HAL_app_bsp/bsp/bsp_neopixel.c:146:6:bsp_neopixel_IsReady	4	static
