@@ -2,3 +2,5 @@
 **/power-backups/
 **/*-backups/
 _autosave*
+build/
+

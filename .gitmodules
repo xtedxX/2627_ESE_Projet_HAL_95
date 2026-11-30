@@ -1,0 +1,3 @@
+[submodule "Firmware/HAL_95_GUI"]
+	path = Firmware/HAL_95_GUI
+	url = https://github.com/xtedxX/HAL_95_GUI.git

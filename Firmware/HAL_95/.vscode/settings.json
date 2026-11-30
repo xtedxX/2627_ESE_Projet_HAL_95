@@ -1,0 +1,7 @@
+{
+  "cmake.cmakePath": "C:/ST/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.cmake.win32_1.1.200.202605190741/tools/bin/cmake.exe",
+  "cmake.generator": "Ninja",
+  "cmake.environment": {
+    "PATH": "C:/ST/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.ninja.win32_1.1.200.202606260906/tools/bin;${env:PATH}"
+  }
+}
