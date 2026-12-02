@@ -185,6 +185,9 @@ void app_interface_handle_btn_click(void) {
     } else if (st->oled_page == OLED_PAGE_TARGETS) {
       st->oled_target_idx =
           (uint8_t)((st->oled_target_idx + 1U) % OLED_TARGETS_COUNT);
+    } else if (st->oled_page == OLED_PAGE_MUSIC) {
+      st->oled_music_idx =
+          (uint8_t)((st->oled_music_idx + 1U) % OLED_MUSIC_COUNT);
     } else if (st->oled_page == OLED_PAGE_AUTO) {
       st->oled_page = OLED_PAGE_MENU;
       st->oled_menu_idx = 0;
@@ -231,11 +234,31 @@ void app_interface_handle_btn_long(void) {
       st->oled_page = OLED_PAGE_EYE;
       break;
     case 5:
+      st->oled_page = OLED_PAGE_MUSIC;
+      st->oled_music_idx = 0;
+      break;
+    case 6:
     default:
       st->oled_page = OLED_PAGE_AUTO;
       break;
     }
     bsp_buzzer_beep(1500, 40);
+  } else if (st->oled_page == OLED_PAGE_MUSIC) {
+    static const buzzer_melody_id_t music_ids[OLED_MUSIC_COUNT - 1U] = {
+        BUZZER_MELODY_VICTORY,        BUZZER_MELODY_IMPERIAL_MARCH,
+        BUZZER_MELODY_DAISY_BELL,     BUZZER_MELODY_MERRY_CHRISTMAS,
+        BUZZER_MELODY_TARGET,         BUZZER_MELODY_ERROR,
+        BUZZER_MELODY_REVERSE};
+    if (st->oled_music_idx < (OLED_MUSIC_COUNT - 1U)) {
+      bsp_buzzer_play_melody(music_ids[st->oled_music_idx]);
+    } else {
+      st->oled_page = OLED_PAGE_MENU;
+      if (st->menu_idle_timer != NULL) {
+        xTimerReset(st->menu_idle_timer, 0);
+      }
+      bsp_buzzer_beep(1000, 30);
+    }
+    return;
   } else if (st->oled_page == OLED_PAGE_TARGETS) {
     uint8_t bit = 0;
     switch (st->oled_target_idx) {
@@ -478,13 +501,43 @@ void app_interface_oled_step(uint8_t anim_tick, TickType_t boot_until) {
   case OLED_PAGE_MENU: {
     static const char *const menu_items[OLED_MENU_COUNT] = {
         "Mission",      "Telemetrie Alim", "Capteurs ToF",
-        "Capteur APDS", "Oeil HAL / Yeux", "Retour"};
-    bsp_oled_FillRect(0, 0, 127, 9, true);
-    bsp_oled_DrawText(4, 1, "MENU HAL 95", BSP_OLED_FONT_SMALL, false);
-    for (uint8_t i = 0; i < OLED_MENU_COUNT; i++) {
-      uint8_t y = (uint8_t)(10U + i * 9U);
+        "Capteur APDS", "Oeil HAL / Yeux", "Musique", "Retour"};
+    bsp_oled_FillRect(0, 0, 127, 11, true);
+    snprintf(line, sizeof(line), "MENU HAL 95 (%u/%u)",
+             (unsigned)(st->oled_menu_idx + 1U), (unsigned)OLED_MENU_COUNT);
+    bsp_oled_DrawText(4, 2, line, BSP_OLED_FONT_SMALL, false);
+    uint8_t start = 0U;
+    if (st->oled_menu_idx >= 5U) {
+      start = (uint8_t)(st->oled_menu_idx - 4U);
+    }
+    for (uint8_t row = 0U; row < 5U && (start + row) < OLED_MENU_COUNT; row++) {
+      uint8_t idx = (uint8_t)(start + row);
+      uint8_t y = (uint8_t)(13U + row * 10U);
       snprintf(line, sizeof(line), "%c %s",
-               (i == st->oled_menu_idx) ? '>' : ' ', menu_items[i]);
+               (idx == st->oled_menu_idx) ? '>' : ' ', menu_items[idx]);
+      bsp_oled_DrawText(2, y, line, BSP_OLED_FONT_SMALL, true);
+    }
+    break;
+  }
+
+  case OLED_PAGE_MUSIC: {
+    static const char *const music_titles[OLED_MUSIC_COUNT] = {
+        "Victoire",        "Star Wars",     "Daisy Bell",
+        "Merry Christmas", "Cible detect",  "Alerte erreur",
+        "Bip recul",       "Retour"};
+    bsp_oled_FillRect(0, 0, 127, 11, true);
+    snprintf(line, sizeof(line), "MUSIQUE (%u/%u)",
+             (unsigned)(st->oled_music_idx + 1U), (unsigned)OLED_MUSIC_COUNT);
+    bsp_oled_DrawText(4, 2, line, BSP_OLED_FONT_SMALL, false);
+    uint8_t start = 0U;
+    if (st->oled_music_idx >= 5U) {
+      start = (uint8_t)(st->oled_music_idx - 4U);
+    }
+    for (uint8_t row = 0U; row < 5U && (start + row) < OLED_MUSIC_COUNT; row++) {
+      uint8_t idx = (uint8_t)(start + row);
+      uint8_t y = (uint8_t)(13U + row * 10U);
+      snprintf(line, sizeof(line), "%c %s",
+               (idx == st->oled_music_idx) ? '>' : ' ', music_titles[idx]);
       bsp_oled_DrawText(2, y, line, BSP_OLED_FONT_SMALL, true);
     }
     break;

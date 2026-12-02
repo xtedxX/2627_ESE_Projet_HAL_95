@@ -173,6 +173,9 @@ static void prv_bt_cmd_callback(const char *line) {
         } else if (strcasecmp(p, "DAISY") == 0 || strcasecmp(p, "HAL") == 0) {
             app_event_t evt = {.type = EVT_BT_CMD_BUZZER_MELODY, .param = BUZZER_MELODY_DAISY_BELL, .param2 = 0};
             app_post_event(&evt);
+        } else if (strcasecmp(p, "XMAS") == 0 || strcasecmp(p, "CHRISTMAS") == 0 || strcasecmp(p, "NOEL") == 0) {
+            app_event_t evt = {.type = EVT_BT_CMD_BUZZER_MELODY, .param = BUZZER_MELODY_MERRY_CHRISTMAS, .param2 = 0};
+            app_post_event(&evt);
         } else if (strcasecmp(p, "OFF") == 0 || strcasecmp(p, "STOP") == 0) {
             app_event_t evt = {.type = EVT_BT_CMD_BUZZER_STOP, .param = 0, .param2 = 0};
             app_post_event(&evt);

@@ -434,6 +434,7 @@ void bsp_buzzer_play_melody(buzzer_melody_id_t melody) {
         case BUZZER_MELODY_ERROR:          bsp_buzzer_PlayErrorAlert(); break;
         case BUZZER_MELODY_IMPERIAL_MARCH: bsp_buzzer_PlayImperialMarch(); break;
         case BUZZER_MELODY_DAISY_BELL:     bsp_buzzer_PlayDaisyBell(); break;
+        case BUZZER_MELODY_MERRY_CHRISTMAS: bsp_buzzer_PlayMerryChristmas(); break;
         case BUZZER_MELODY_REVERSE:        bsp_buzzer_PlayReverseBeep(); break;
         default: break;
     }

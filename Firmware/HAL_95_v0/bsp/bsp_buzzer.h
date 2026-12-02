@@ -124,6 +124,11 @@ void bsp_buzzer_PlayImperialMarch(void);
 void bsp_buzzer_PlayDaisyBell(void);
 
 /**
+ * @brief  Joue le début de "We Wish You a Merry Christmas".
+ */
+void bsp_buzzer_PlayMerryChristmas(void);
+
+/**
  * @brief  Indique si le buzzer est en train de jouer un son ou une mélodie.
  * @return true si actif, false sinon.
  */

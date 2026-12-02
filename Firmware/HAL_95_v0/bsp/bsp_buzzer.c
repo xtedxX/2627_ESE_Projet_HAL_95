@@ -69,6 +69,24 @@ static const buzzer_note_t s_daisy_bell[] = {
     {BUZZER_NOTE_E4, 300}, {0, 30}, {BUZZER_NOTE_G4, 300}, {0, 30},
     {BUZZER_NOTE_D4, 450}, {0, 0}};
 
+/* 6. We Wish You a Merry Christmas (Début) */
+static const buzzer_note_t s_merry_christmas[] = {
+    {BUZZER_NOTE_G4, 260}, {0, 20}, {BUZZER_NOTE_C5, 260}, {0, 20},
+    {BUZZER_NOTE_C5, 130}, {0, 15}, {BUZZER_NOTE_D5, 130}, {0, 15},
+    {BUZZER_NOTE_C5, 130}, {0, 15}, {BUZZER_NOTE_B4, 130}, {0, 15},
+    {BUZZER_NOTE_A4, 260}, {0, 20}, {BUZZER_NOTE_A4, 260}, {0, 20},
+    {BUZZER_NOTE_A4, 260}, {0, 20}, {BUZZER_NOTE_D5, 260}, {0, 20},
+    {BUZZER_NOTE_D5, 130}, {0, 15}, {BUZZER_NOTE_E5, 130}, {0, 15},
+    {BUZZER_NOTE_D5, 130}, {0, 15}, {BUZZER_NOTE_C5, 130}, {0, 15},
+    {BUZZER_NOTE_B4, 260}, {0, 20}, {BUZZER_NOTE_G4, 260}, {0, 20},
+    {BUZZER_NOTE_G4, 260}, {0, 20}, {BUZZER_NOTE_E5, 260}, {0, 20},
+    {BUZZER_NOTE_E5, 130}, {0, 15}, {BUZZER_NOTE_F5, 130}, {0, 15},
+    {BUZZER_NOTE_E5, 130}, {0, 15}, {BUZZER_NOTE_D5, 130}, {0, 15},
+    {BUZZER_NOTE_C5, 260}, {0, 20}, {BUZZER_NOTE_A4, 260}, {0, 20},
+    {BUZZER_NOTE_G4, 130}, {0, 15}, {BUZZER_NOTE_G4, 130}, {0, 15},
+    {BUZZER_NOTE_A4, 260}, {0, 20}, {BUZZER_NOTE_D5, 260}, {0, 20},
+    {BUZZER_NOTE_B4, 260}, {0, 20}, {BUZZER_NOTE_C5, 520}, {0, 0}};
+
 static const buzzer_note_t *s_current_melody = NULL;
 static uint8_t s_melody_step = 0U;
 static uint32_t s_step_end_tick = 0U;
@@ -165,6 +183,12 @@ void bsp_buzzer_PlayImperialMarch(void) {
 
 void bsp_buzzer_PlayDaisyBell(void) {
   s_current_melody = s_daisy_bell;
+  s_melody_step = 0U;
+  s_step_end_tick = 0U;
+}
+
+void bsp_buzzer_PlayMerryChristmas(void) {
+  s_current_melody = s_merry_christmas;
   s_melody_step = 0U;
   s_step_end_tick = 0U;
 }

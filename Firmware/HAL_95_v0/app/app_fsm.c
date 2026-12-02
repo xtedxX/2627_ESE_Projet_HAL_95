@@ -473,6 +473,7 @@ void app_fsm_handle_event(const app_event_t *evt) {
               : 0;
     }
     s_state.mission_state = MISSION_STATE_COMPLETE;
+    bsp_buzzer_play_victory_jingle();
     app_bt_send_mission_chrono("MISSION TERMINEE");
     break;
 

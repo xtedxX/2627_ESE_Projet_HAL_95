@@ -32,8 +32,9 @@ extern "C" {
 #define TRAP_BLACKLIST_RADIUS_MM 100
 #define SCAN_MAX_RANGE_MM 950
 
-#define OLED_MENU_COUNT 6U
+#define OLED_MENU_COUNT 7U
 #define OLED_TARGETS_COUNT 5U
+#define OLED_MUSIC_COUNT 8U
 
 #define TARGET_MASK_RED (1U << 0)
 #define TARGET_MASK_GREEN (1U << 1)
@@ -66,7 +67,8 @@ typedef enum {
   OLED_PAGE_TELEM,
   OLED_PAGE_SENSORS,
   OLED_PAGE_COLOR,
-  OLED_PAGE_EYE
+  OLED_PAGE_EYE,
+  OLED_PAGE_MUSIC
 } app_oled_page_t;
 
 typedef enum { OLED_EYE_HAL9000 = 0, OLED_EYE_ANIMATED } app_oled_eye_style_t;
@@ -123,6 +125,7 @@ typedef struct {
   volatile app_oled_page_t oled_page;
   volatile uint8_t oled_menu_idx;
   volatile uint8_t oled_target_idx;
+  volatile uint8_t oled_music_idx;
   volatile uint8_t target_mask;
   uint8_t collected_mask;
   volatile app_oled_eye_style_t oled_eye_style;
